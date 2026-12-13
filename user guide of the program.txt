@@ -1,0 +1,19 @@
+user guide of the program
+
+before execute the program read the user guide first
+
+
+1) download the program in a new file and name it 
+2) download your data in that new file, and name the data, for example "data_1"
+3) open the progam and go to line 6
+4) change "data_real.csv" by "data_1.csv"
+5) execute the program
+6) 3 new graph will be crate and be upload in the new file you had just creat
+7) go to the new file and find the graph the wil name :
+	fecal_live_bacteria
+	ilieum_live_bacteria
+	caecum_live_bacteria
+we suggest to rename them like you want
+
+if you have several data don't forget to download the graph in a another file 
+if not the 3 graph you just had, will be replace with the new one from the new execution
